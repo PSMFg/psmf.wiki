@@ -12,5 +12,5 @@ You are more than welcome to Leave a message to the authors:
 ## Work together for Education
 * [The Federal Institute of Education and Technology at Sertao Pernambucano](https://ifsertao-pe.edu.br) - Petrolina - Brazil.
 * [The Federal University of Pernambuco](http://www2.cin.ufpe.br/en/) - Recife - Brazil.
-### This software is free for any Educational Purpose
+### This software is free for any Educational Purpose :)
 
