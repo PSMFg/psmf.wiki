@@ -9,8 +9,8 @@ Here is a [short video](https://youtube.com/watch?v=1byhH31WIIw) showing how to 
 ## Contact the authors
 You are more than welcome to Leave a message to the authors:
 * Alexandre Correia (alexandre.correia@ifsertao-pe.edu.br);
-* Juliano Iyoda (jmi@cin.ufpe.br); and
-* Alexandre Mota (acm@cin.ufpe.br).
+* Juliano Manabu Iyoda (jmi@cin.ufpe.br); and
+* Alexandre Cabral Mota (acm@cin.ufpe.br).
 ## Work together for Education
 * [The Federal Institute of Education and Technology at Sertao Pernambucano](https://ifsertao-pe.edu.br) - Petrolina - Brazil.
 * [The Federal University of Pernambuco](http://www2.cin.ufpe.br/en/) - Recife - Brazil.
